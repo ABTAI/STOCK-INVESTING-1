@@ -9,7 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+<<<<<<< feature/deactivate-delisted-asset-profiles-in-fmp-service
 - Deactivated asset profiles automatically on delisting in the _Financial Modeling Prep_ service
+=======
+- Migrated various components from `NgClass` to class bindings
+
+### Fixed
+
+- Fixed a visual regression in the bottom navigation bar on mobile
+>>>>>>> main
 
 ## 3.2.0 - 2026-05-03
 
